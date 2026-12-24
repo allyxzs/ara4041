@@ -1,0 +1,24 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node
+node_modules/
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+
+
+
+
+
+
+
+
+
